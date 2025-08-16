@@ -8,15 +8,6 @@
 import SwiftUI
 import Observation
 
-@Observable
-class CounterModel {
-    var value: Int = 0
-    
-    func increment() {
-        value += 1
-    }
-}
-
 struct ContentView: View {
     @State private var counter = CounterModel()  
     
